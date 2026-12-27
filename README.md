@@ -1,13 +1,13 @@
 # Adaptive Inverse Coherence for Sparse Recovery
 
-[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html) | [DOI](https://doi.org/10.5281/zenodo.25691515)
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/adaptive-inverse-coherence-for-sparse-recovery.html) | [DOI](https://doi.org/10.5281/zenodo.25699094)
 
-How many Gaussian measurements are needed to recover a sparse signal if an adversary sees the measurement matrix before choosing the signal and the noise?
+How many measurements suffice for sparse recovery when the signal and noise can both depend on the realized design?
 
-We study recovery of a k-sparse vector in dimension d from n measurements, with error in the maximum norm compared with the largest correlation between the noise and the columns of the matrix. For every fixed matrix X, the best possible approximation factor equals the maximum of ‖v‖∞/‖XᵀXv‖∞ over 2k-sparse vectors v. For Gaussian matrices with k growing, k = o(d) and n much larger than k log d, this factor is 1 + (1+o(1)) √(8k² log(d/k)/n). This proves, with the exact constant, the conjecture that about k² log(d/k) measurements are necessary for a constant factor.
+For a fixed matrix X, a restricted inverse of the Gram matrix gives the exact worst-case ratio of maximum coordinate error to the maximum absolute correlation of the noise with a column of X. For k nonzeros in dimension d, achieving a fixed ratio A above one requires asymptotically 8k² log(d/k)/(A−1)² measurements under normalized Gaussian designs as k grows and k/d tends to zero. A linear program and two residual corrections attain the threshold without knowing the noise magnitude. We extend the law to fixed standardized sub-Gaussian entry distributions and bound the additional cost of requiring a sparse output.
 
-Keywords: sparse recovery, compressed sensing, adaptive adversary, random matrix theory, support recovery, sample complexity, minimax lower bounds
+Keywords: sparse recovery, adaptive variable selection, inverse Gram matrix, sup-norm estimation, random designs
 
-## First release
+[Supplementary material](supplement.zip)
 
-`main_2026-08-13.pdf` is the paper as first published on August 13, 2026, with its OpenTimestamps proof. It proves the lower bound up to constants. The TeX source and bibliography in this repository belong to that release.
+[First release](main_2026-08-13.pdf)
